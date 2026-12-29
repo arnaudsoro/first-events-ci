@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FIRST EVENTS CI · Location de matériel et organisation de cérémonies</title>
+<meta name="description" content="Location de chaises, tables, vaisselle et matériel de réception. Organisation de mariages et cérémonies. Devis par WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- ✏️ VOS INFORMATIONS : modifiez uniquement ce bloc -->
+<script>
+const SITE = {
+  nom: "FIRST EVENTS CI",
+  slogan: "Laissez la magie s’opérer",
+  intro: "Location de matériel de réception et organisation de cérémonies : mariages, fiançailles, anniversaires et événements professionnels.",
+  whatsapp: "2250759753189",            // numéro WhatsApp, sans « + » ni espaces (indicatif 225 inclus)
+  telephone: "+225 07 59 75 31 89",
+  email: "cifirsteventsci@gmail.com",
+  zone: "Abidjan et environs",
+  horaires: "Tous les jours, de 8 h à 20 h",
+  facebook: "https://www.facebook.com/share/1ePv1iRUAk/?mibextid=wwXIfr", instagram: "https://www.instagram.com/first_events_ci?dmpr=aGxsejg4czZqcTZs&utm_source=qr", tiktok: "https://www.tiktok.com/@firsteventsci?_r=1&_t=ZS-9Cbr2orZ1L2",
+  services: [
+    ["Chaises hirondelles", "Des chaises solides et élégantes pour tous vos invités."],
+    ["Tables", "Tables rondes et rectangulaires, en toutes quantités."],
+    ["Vaisselle", "Assiettes, verres et couverts pour un service soigné."],
+    ["Chauffe-plats", "Matériel de réception pour servir les plats chauds."],
+    ["Décoration", "Une ambiance sur mesure, aux couleurs de votre événement."],
+    ["Organisation", "Mariages, anniversaires et cérémonies, de A à Z."],
+    
+  ],
+  categories: {
+    "Mobilier": [["Chaise hirondelle","galerie/chaise-hirondelle.jpg","Assise confortable, finition soignée."],["Table ronde","galerie/table-ronde.jpg","Idéale pour 8 à 10 personnes."],["Table rectangulaire","galerie/table-rectangulaire.jpg","Pour buffets et grandes tablées."]],
+    "Vaisselle": [["Assiettes","galerie/assiettes.jpg","Plates et creuses, par lot."],["Verres","galerie/verres.jpg","Eau, vin et cocktail."],["Couverts","galerie/couverts.jpg","Fourchettes, couteaux, cuillères."]],
+    "Réception": [["Chauffe-plats","galerie/chauffe-plats.jpg","Gardez vos plats à bonne température."],["Nappes et housses","galerie/nappes-housses.jpg","Nappes et housses de chaise assorties."],["Décoration de table","galerie/decoration-table.jpg","Centres de table et accessoires."]]
+  },
+  etapes: [
+    ["Choisissez", "Sélectionnez votre matériel dans le catalogue."],
+    ["Précisez", "Indiquez la date et le lieu de l’événement."],
+    ["Recevez votre devis", "Nous vous répondons sur WhatsApp."],
+    ["Confirmez", "Validez la réservation et les conditions de location."],
+    ["Profitez", "Le matériel est livré ou retiré, comme convenu."]
+  ],
+  realisations: [   // [titre, photo]
+    ["Mariage", "galerie/realisation-1.jpg"],
+    ["Fiançailles", "galerie/realisation-2.jpg"],
+    ["Anniversaire", "galerie/realisation-3.jpg"],
+    ["Réception professionnelle", "galerie/realisation-4.jpg"]
+  ],
+  aPropos: "FIRST EVENTS CI accompagne les familles et les entreprises dans la réussite de leurs cérémonies. Notre engagement : un matériel propre, des horaires respectés et une équipe à l’écoute.",
+  valeurs: ["Ponctualité", "Qualité du matériel", "Écoute du client"],
+  avis: []   // exemple : [["Nom du client", "Son témoignage réel, avec son accord."]]
+};
+</script>
+
+<style>
+:root{--bg:#fbfaf5;--bg2:#eef3ee;--card:#fff;--ink:#1c2b24;--mute:#5a6b62;--green:#12382c;--green2:#1f5a45;--gold:#b8923a;--line:rgba(18,56,44,.15);--hbg:rgba(251,250,245,.94);--ease:cubic-bezier(.2,.7,.2,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);background:var(--green)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a16;--bg2:#16241e;--card:#1b2c25;--ink:#ece8dc;--mute:#a7b5ad;--line:rgba(236,232,220,.18);--hbg:rgba(16,26,22,.94)}}
+:root[data-theme="dark"]{--bg:#101a16;--bg2:#16241e;--card:#1b2c25;--ink:#ece8dc;--mute:#a7b5ad;--line:rgba(236,232,220,.18);--hbg:rgba(16,26,22,.94)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 1.05rem/1.7 'Outfit',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hbg);z-index:49}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.4rem}
+section{padding:5rem 0}
+.alt{background:var(--bg2)}
+h2{font:500 clamp(2rem,8vw,2.9rem)/1.1 'Cormorant Garamond',serif;margin-bottom:.8rem}
+.lead{color:var(--mute);max-width:34rem;margin-bottom:2.4rem}
+.gold{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:50px;padding:.7rem 1.7rem;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#16130a;font:500 .95rem 'Outfit',sans-serif;text-decoration:none;cursor:pointer;transition:background .5s var(--ease),color .5s var(--ease)}
+.btn:hover{background:#cfa94c}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+.btn.wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
+.btn.wa:hover{background:#177a41}
+
+/* En-tête */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--hbg);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:.6rem;font:600 1.15rem 'Cormorant Garamond',serif;letter-spacing:.14em;text-decoration:none;color:var(--green)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand{color:var(--gold)}}
+:root[data-theme="dark"] .brand{color:var(--gold)}
+.logo{height:46px;width:auto;background:#fff;border-radius:6px;padding:2px 4px}.flogo{height:120px;width:auto;background:#fff;border-radius:8px;padding:6px 10px;margin:0 auto 1.2rem;display:block}.brand i{color:var(--gold);font-style:normal;margin-right:.45rem}
+#burger{width:46px;height:46px;border:0;background:none;color:var(--ink);cursor:pointer;font-size:1.5rem}
+nav{position:fixed;left:0;right:0;top:calc(65px + env(safe-area-inset-top,0px));background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem 1.4rem 1.4rem;display:none;flex-direction:column}
+nav.open{display:flex}
+nav a{padding:.75rem 0;text-decoration:none;border-bottom:1px solid var(--line)}
+nav .btn{margin-top:1rem;border-bottom:0}
+@media (min-width:860px){
+  #burger{display:none}
+  nav,nav.open{position:static;display:flex;flex-direction:row;align-items:center;gap:1.4rem;border:0;padding:0;background:none}
+  nav a{border:0;padding:0;font-size:.95rem}
+  nav .btn{margin:0;min-height:42px;padding:.4rem 1.2rem}
+}
+
+/* Accueil */
+.hero{background:radial-gradient(circle at 80% 10%,#1f5a45,var(--green) 60%);color:#f4efe0;padding:7rem 0 3.5rem;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,56,44,.1) 0%,rgba(18,56,44,.2) 28%,rgba(18,56,44,.92) 66%,var(--green) 82%)}
+@media (min-width:860px){.hero{align-items:center}.hero-bg{left:42%}.hero-bg::after{background:linear-gradient(90deg,var(--green) 0%,rgba(18,56,44,.15) 45%,rgba(18,56,44,0) 100%)}.hero .wrap>*{max-width:34rem}}
+.hero .wrap{position:relative;z-index:1}
+.hero .tag{font:400 .85rem 'Outfit';letter-spacing:.22em;color:#d8b865;margin-bottom:1.4rem}
+.hero h1{font:600 clamp(2.4rem,11vw,5rem)/.98 'Cormorant Garamond',serif;letter-spacing:.02em}
+.hero h1 em{display:block;font-style:italic;font-weight:500;color:#d8b865;font-size:.55em;margin-top:.9rem}
+.hero p.i{max-width:30rem;margin:1.6rem 0 2.2rem;opacity:.9}
+.cta{display:flex;flex-wrap:wrap;gap:.9rem}
+
+/* Services */
+.grid{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.svc{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);padding:1.3rem 1.4rem;border-radius:4px}
+.svc h3{font:600 1.45rem/1.2 'Cormorant Garamond',serif;margin-bottom:.3rem}
+.svc p{color:var(--mute);font-size:.98rem}
+
+/* Catalogue */
+.tabs{display:flex;gap:.5rem;overflow-x:auto;margin-bottom:1.5rem;padding-bottom:.3rem}
+.tab{flex:none;min-height:44px;padding:.4rem 1.2rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:400 .95rem 'Outfit';cursor:pointer;transition:background .4s,color .4s}
+.tab[aria-selected="true"]{background:var(--green);color:#f4efe0;border-color:var(--green)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.ph{height:180px;overflow:hidden;display:grid;place-items:center;font-size:2.6rem;background:linear-gradient(135deg,rgba(184,146,58,.2),rgba(31,90,69,.18))}
+.ph img{width:100%;height:100%;object-fit:cover}.item .b{padding:1rem 1.2rem 1.2rem}
+.item h3{font:600 1.4rem/1.2 'Cormorant Garamond',serif}
+.item p{color:var(--mute);font-size:.95rem;margin:.2rem 0 .9rem}
+.qty{display:flex;align-items:center;gap:.8rem}
+.qty button{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:none;color:var(--ink);font-size:1.3rem;cursor:pointer}
+.qty output{min-width:2rem;text-align:center;font-weight:500}
+.qty small{margin-left:auto;color:var(--mute)}
+#bar{position:fixed;left:1rem;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:40;display:none;align-items:center;justify-content:space-between;gap:1rem;background:var(--green);color:#f4efe0;padding:.7rem .8rem .7rem 1.3rem;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:520px;margin:0 auto}
+#bar.on{display:flex}
+#bar .btn{min-height:42px;padding:.3rem 1.3rem}
+
+/* Réalisations */
+.real{aspect-ratio:4/3;border-radius:4px;display:flex;align-items:flex-end;padding:1.2rem;color:#f4efe0;font:500 1.5rem 'Cormorant Garamond',serif;background:linear-gradient(160deg,var(--green2),var(--green));position:relative}
+.real:nth-child(even){background:linear-gradient(160deg,#8a6c24,#4a3a14)}
+.real img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:4px}.real::after{content:'';position:absolute;inset:0;border-radius:4px;background:linear-gradient(transparent 45%,rgba(18,56,44,.88))}.real span{position:relative;z-index:1}.real small{position:absolute;top:1rem;left:1.2rem;font:300 .8rem 'Outfit';opacity:.7}
+
+/* Étapes */
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:1.4rem}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:1rem}
+.steps li::before{content:counter(s);width:3rem;height:3rem;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font:600 1.4rem 'Cormorant Garamond',serif;color:var(--gold)}
+.steps h3{font:600 1.4rem/1.2 'Cormorant Garamond',serif}
+.steps p{color:var(--mute)}
+
+/* Devis */
+.form{display:grid;gap:1rem;max-width:560px}
+label{display:grid;gap:.35rem;font-size:.9rem;color:var(--mute)}
+input,select,textarea{width:100%;min-height:50px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font:400 1rem 'Outfit',sans-serif}
+textarea{min-height:100px;resize:vertical}
+#recap{border:1px dashed var(--gold);border-radius:4px;padding:1rem 1.2rem;color:var(--mute);font-size:.95rem}
+#recap b{color:var(--ink);font-weight:500}
+#err{color:#c0392b;min-height:1.4rem;font-size:.9rem}
+
+/* À propos / avis / contact */
+.vals{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.vals span{padding:.4rem 1.1rem;border:1px solid var(--gold);border-radius:999px;font-size:.92rem}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);padding:1.4rem;border-radius:4px;font:italic 500 1.3rem/1.4 'Cormorant Garamond',serif}
+blockquote cite{display:block;margin-top:.7rem;font:300 .9rem 'Outfit';font-style:normal;color:var(--mute)}
+.contact p{margin-bottom:.5rem}
+.contact a{color:var(--gold)}
+footer{background:var(--green);color:#e9e4d3;padding:3rem 0 calc(6rem + env(safe-area-inset-bottom,0px));text-align:center}
+footer .brand{color:#d8b865;display:block;margin-bottom:.4rem}
+footer .soc{display:flex;gap:1.4rem;justify-content:center;margin:1.2rem 0}
+footer small{opacity:.7}
+#wafab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:39;width:56px;height:56px;border-radius:50%;background:#1f8f4e;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3);text-decoration:none;font-size:1.6rem}
+body.hasq #wafab{display:none}
+
+/* Apparition */
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1.3s var(--ease),transform 1.3s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap bar">
+  <a class="brand" href="#accueil"><img class="logo" id="logoH" src="logo.jpg" alt="Logo FIRST EVENTS CI"><span data-t="nom"></span></a>
+  <button id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#services">Nos services</a><a href="#catalogue">Catalogue</a><a href="#realisations">Réalisations</a><a href="#devis">Réservation</a><a href="#contact">Contact</a>
+    <a class="btn wa" id="waNav" target="_blank" rel="noopener">Devis sur WhatsApp</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" id="accueil"><div class="hero-bg"><img src="galerie/accueil.jpg" alt="Notre équipe accueille une cliente dans nos bureaux" fetchpriority="high"></div><div class="wrap">
+  <p class="tag" data-t="zone"></p>
+  <h1><span data-t="nom"></span><em data-t="slogan"></em></h1>
+  <p class="i" data-t="intro"></p>
+  <div class="cta"><a class="btn" href="#services">Découvrir nos services</a><a class="btn line" href="#devis">Demander un devis</a></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2 class="rv">Nos services</h2><p class="lead rv">Tout le nécessaire pour recevoir vos invités dans de bonnes conditions.</p>
+  <div class="grid g3" id="svc"></div>
+</div></section>
+
+<section id="catalogue" class="alt"><div class="wrap">
+  <h2 class="rv">Catalogue de location</h2><p class="lead rv">Ajoutez les articles qui vous intéressent : ils seront joints à votre demande de devis.</p>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="grid g3" id="items"></div>
+</div></section>
+
+<section id="realisations"><div class="wrap">
+  <h2 class="rv">Nos réalisations</h2><p class="lead rv">Quelques-unes des cérémonies que nous avons équipées.</p>
+  <div class="grid" id="real"></div>
+</div></section>
+
+<section id="process" class="alt"><div class="wrap">
+  <h2 class="rv">Comment ça marche ?</h2><p class="lead rv">Cinq étapes simples, de votre choix jusqu’au jour J.</p>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section id="devis"><div class="wrap">
+  <h2 class="rv">Demande de devis et réservation</h2><p class="lead rv">Remplissez ce formulaire : votre demande part directement sur notre WhatsApp.</p>
+  <div class="form rv">
+    <div id="recap"></div>
+    <label>Nom complet<input id="f-nom" autocomplete="name"></label>
+    <label>Type d’événement<select id="f-type"><option>Mariage</option><option>Fiançailles</option><option>Anniversaire</option><option>Cérémonie familiale</option><option>Événement professionnel</option><option>Autre</option></select></label>
+    <label>Date de l’événement<input id="f-date" type="date"></label>
+    <label>Lieu de l’événement<input id="f-lieu" autocomplete="street-address"></label>
+    <label>Besoins particuliers<textarea id="f-note" placeholder="Nombre d’invités, livraison, installation…"></textarea></label>
+    <p id="err" role="alert"></p>
+    <button class="btn wa" id="send" type="button">Envoyer ma demande sur WhatsApp</button>
+  </div>
+</div></section>
+
+<section id="apropos" class="alt"><div class="wrap">
+  <h2 class="rv">À propos de nous</h2>
+  <p class="lead rv" style="margin-bottom:0" data-t="aPropos"></p>
+  <div class="vals rv" id="vals"></div>
+</div></section>
+
+<section id="avis" hidden><div class="wrap">
+  <h2 class="rv">Avis de nos clients</h2><div class="grid" id="avisList"></div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <h2 class="rv">Contact</h2>
+  <p class="rv">Téléphone : <a id="tel"></a></p>
+  <p class="rv">E-mail : <a id="mail"></a></p>
+  <p class="rv">Zone d’intervention : <span data-t="zone"></span></p>
+  <p class="rv">Disponibilité : <span data-t="horaires"></span></p>
+  <p class="rv" style="margin-top:1.4rem"><a class="btn wa" id="waContact" target="_blank" rel="noopener" style="color:#fff">Écrire sur WhatsApp</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <img class="flogo" id="logoF" alt="Logo FIRST EVENTS CI"><span class="brand" data-t="nom"></span><p data-t="slogan" style="font-style:italic"></p>
+  <div class="soc"><a id="fb" target="_blank" rel="noopener">Facebook</a><a id="ig" target="_blank" rel="noopener">Instagram</a><a id="tk" target="_blank" rel="noopener">TikTok</a></div>
+  <small>© <span id="yr"></span> <span data-t="nom"></span></small>
+</div></footer>
+
+<div id="bar"><span id="barTxt"></span><a class="btn" href="#devis">Mon devis</a></div>
+<a id="wafab" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">✆</a>
+
+<script>
+(function(){
+  var S=SITE, $=function(s){return document.querySelector(s)}, $$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var wa='https://wa.me/'+S.whatsapp, cart={}, cat=Object.keys(S.categories)[0];
+  $$('[data-t]').forEach(function(e){e.textContent=S[e.dataset.t]});
+  document.title=S.nom+' · '+S.slogan;
+  ['#waNav','#waContact','#wafab'].forEach(function(s){$(s).href=wa+'?text='+encodeURIComponent('Bonjour '+S.nom+', je souhaite un devis.')});
+  $('#tel').textContent=S.telephone; $('#tel').href='tel:'+S.telephone.replace(/\s/g,'');
+  $('#mail').textContent=S.email; $('#mail').href='mailto:'+S.email;
+  $('#fb').href=S.facebook; $('#ig').href=S.instagram; $('#tk').href=S.tiktok;
+  $('#yr').textContent=new Date().getFullYear();
+  $('#logoF').src=$('#logoH').src;
+
+  $('#svc').innerHTML=S.services.map(function(s){return '<div class="svc rv"><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>'}).join('');
+  $('#real').innerHTML=S.realisations.map(function(r){return '<div class="real rv"><img src="'+r[1]+'" alt="'+r[0]+'" loading="lazy" decoding="async"><span>'+r[0]+'</span></div>'}).join('');
+  $('#steps').innerHTML=S.etapes.map(function(e){return '<li class="rv"><div><h3>'+e[0]+'</h3><p>'+e[1]+'</p></div></li>'}).join('');
+  $('#vals').innerHTML=S.valeurs.map(function(v){return '<span>'+v+'</span>'}).join('');
+  if(S.avis.length){$('#avis').hidden=false;$('#avisList').innerHTML=S.avis.map(function(a){return '<blockquote class="rv">'+a[1]+'<cite>'+a[0]+'</cite></blockquote>'}).join('')}
+
+  /* Catalogue */
+  function tabs(){
+    $('#tabs').innerHTML=Object.keys(S.categories).map(function(c){return '<button class="tab" role="tab" aria-selected="'+(c===cat)+'" data-c="'+c+'">'+c+'</button>'}).join('');
+    $$('.tab').forEach(function(b){b.onclick=function(){cat=b.dataset.c;tabs();items()}});
+  }
+  function items(){
+    $('#items').innerHTML=S.categories[cat].map(function(it){
+      var n=cart[it[0]]||0;
+      return '<div class="item"><div class="ph"><img src="'+it[1]+'" alt="'+it[0]+'" loading="lazy" decoding="async"></div><div class="b"><h3>'+it[0]+'</h3><p>'+it[2]+'</p><div class="qty"><button data-n="'+it[0]+'" data-d="-1" aria-label="Retirer">−</button><output>'+n+'</output><button data-n="'+it[0]+'" data-d="1" aria-label="Ajouter">+</button><small>Sur devis</small></div></div></div>';
+    }).join('');
+    $$('.qty button').forEach(function(b){b.onclick=function(){
+      var k=b.dataset.n; cart[k]=Math.max(0,(cart[k]||0)+Number(b.dataset.d)); if(!cart[k])delete cart[k];
+      b.parentNode.querySelector('output').textContent=cart[k]||0; sync();
+    }});
+  }
+  function lines(){return Object.keys(cart).map(function(k){return cart[k]+' × '+k})}
+  function sync(){
+    var l=lines(), n=Object.keys(cart).reduce(function(a,k){return a+cart[k]},0);
+    $('#bar').classList.toggle('on',n>0); document.body.classList.toggle('hasq',n>0);
+    $('#barTxt').textContent=n+(n>1?' articles':' article');
+    $('#recap').innerHTML=l.length?'<b>Matériel demandé</b><br>'+l.join('<br>'):'Aucun article sélectionné. Ajoutez du matériel depuis le <a href="#catalogue" style="color:var(--gold)">catalogue</a>, ou décrivez vos besoins ci-dessous.';
+  }
+  tabs(); items(); sync();
+
+  /* Envoi WhatsApp */
+  $('#send').onclick=function(){
+    var nom=$('#f-nom').value.trim(), lieu=$('#f-lieu').value.trim(), date=$('#f-date').value;
+    if(!nom||!lieu||!date){$('#err').textContent='Merci de renseigner votre nom, la date et le lieu de l’événement.';return}
+    $('#err').textContent='';
+    var d=new Date(date+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    var msg='Bonjour '+S.nom+', je souhaite un devis.\n\nNom : '+nom+'\nÉvénement : '+$('#f-type').value+'\nDate : '+d+'\nLieu : '+lieu+'\n\nMatériel :\n'+(lines().join('\n')||'À préciser')+(($('#f-note').value.trim())?'\n\nBesoins : '+$('#f-note').value.trim():'');
+    window.open(wa+'?text='+encodeURIComponent(msg),'_blank','noopener');
+  };
+
+  /* Menu mobile */
+  var nav=$('#nav'), bg=$('#burger');
+  bg.onclick=function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰'};
+  $$('#nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');bg.textContent='☰'})});
+
+  /* Apparitions */
+  var els=$$('.rv');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')})}
+  else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}
+})();
+</script>
+</body>
+</html>
